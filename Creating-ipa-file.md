@@ -25,10 +25,6 @@
    `There does not seem to be a CURRENT_PROJECT_VERSION key set for this project.  Add this key to your target's expert build settings.`
  - make sure you set the value of this key to 1 in the build settings of your Xcode
 
-#### Next Steps    
- - [Delivery to iTunes Connect] (7. Delivery-to-iTunes-connect)
-
-
 #### Next Steps  
   - [Delivery to iTunes Connect](https://github.com/mikexd91/fastlane-ios/wiki/Delivery-to-iTunes-connect)
 
