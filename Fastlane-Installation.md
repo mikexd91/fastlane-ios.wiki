@@ -19,6 +19,6 @@ To check fastlane version
 `fastlane -v`
 
 #### Next Steps  
-  - [Fastlane Setup] (Fastlane-setup)  
+  - [Fastlane Setup](https://github.com/mikexd91/fastlane-ios/wiki/Fastlane-setup)  
     
 
