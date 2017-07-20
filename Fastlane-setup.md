@@ -1,6 +1,6 @@
 
 #### Next Steps  
-  - [Fastlane Init] (https://github.com/mikexd91/fastlane-ios/wiki/Fastlane-init)  
+  - [Fastlane Init](https://github.com/mikexd91/fastlane-ios/wiki/Fastlane-init)
   - [Fastfile configuration and provision signing] (https://github.com/mikexd91/fastlane-ios/wiki/Fastfile-configuration-and-provision-signing)  
   - [Taking Snapshots] (https://github.com/mikexd91/fastlane-ios/wiki/Taking-snapshots)  
   - [Creating IPA file] (https://github.com/mikexd91/fastlane-ios/wiki/Creating-ipa-file)  
