@@ -1,4 +1,11 @@
-8. Putting it all together
+#### 8. Putting it all together
+ - Previously we have completed the various stages of the app release process, namely:
+    - `fastlane provision`
+    - `fastlane screenshot`
+    - `fastlane build`
+    - `fastlane upload`
+ - Now we need to run it one after another, it is still not fully automated
+ - To solve this, we can combine the various steps into a new lane
  - Open fastfile and add the following code after the end of upload lane:
  
  ```
@@ -12,8 +19,10 @@
  ```
 
   - Note: you may want to rename this lane as the template will already have a release lane
-  - Running the terminal command
-  - `fastlane release`
+  - Now you only need to run one command for the entire release process to execute
+  - Enter `fastlane release` in terminal
+  - Now you have a complete automated app delivery system!
+
 
 #### Previous Steps 
   - [Fastlane Init](https://github.com/mikexd91/fastlane-ios/wiki/Fastlane-init)
