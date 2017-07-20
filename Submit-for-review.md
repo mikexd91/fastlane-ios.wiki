@@ -43,7 +43,7 @@
   - Note: itunes_rating_config.json
 
 
-    ```
+    `
     {
   "CARTOON_FANTASY_VIOLENCE": 0,
   "REALISTIC_VIOLENCE": 0,
@@ -58,8 +58,8 @@
   "GRAPHIC_SEXUAL_CONTENT_NUDITY": 0,
   "UNRESTRICTED_WEB_ACCESS": 0,
   "GAMBLING_CONTESTS": 0
-}
-   ```
+   }
+   `
 
  - Now you may return to your terminal and run:
    `fastlane upload`
